@@ -1,5 +1,3 @@
-# Data Creation
-
 This document provides an overview of the `main_create_data.py` script, which is responsible for creating and tokenizing patient sequences for pretraining and fine-tuning.
 
 ## Overview
